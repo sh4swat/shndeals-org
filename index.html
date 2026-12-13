@@ -3,40 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SHN Deals — Unlock Your $100–$250 Shein Haul Credit</title>
 
+  <!-- ========================================================= -->
+  <!-- >>> https://giftclick.org/?offer_id=3302&aff_id=198291 <<<             -->
+  <!-- ========================================================= -->
   <script>
-    // =========================================================================
-    //  👇 PASTE YOUR TWO LINKS RIGHT HERE (ONLY EDIT INSIDE THE QUOTES) 👇
-    // =========================================================================
-
-    // 1. Link for US, UK, Canada, and Australia visitors:
-    const US_UK_CA_AU_LINK = "https://giftclick.org/?offer_id=365&aff_id=22290";
-
-    // 2. Link for ALL OTHER countries:
-    const OTHER_COUNTRIES_LINK = "https://domainfile.info/1906946";
-
-    // =========================================================================
-    //  👆 DO NOT EDIT ANYTHING BELOW THIS LINE 👆
-    // =========================================================================
+    const OFFER_LINK = "https://giftclick.org/?offer_id=3302&aff_id=198291";
   </script>
 
-  <meta name="description" content="Complete 2–3 quick partner app trials to claim your $100–$250 Shein Haul shopping code." />
+  <title>Get a $750 SHEIN Gift Card Today</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
   <style>
     :root {
-      --bg-cream: #f8f5ec;
-      --pink-soft: #efc9c2;
-      --pink-border: #e6bfb8;
-      --card-white: #ffffff;
-      --text-black: #0e0e0e;
-      --text-muted: #5a5751;
-      --card-shadow: 0 10px 28px rgba(20, 16, 10, 0.06);
-      --gold: #dfb253;
-      --green: #38a169;
+      --shein-black: #111111;
+      --shein-dark: #222222;
+      --shein-accent: #e63956;
+      --shein-accent-light: #fff1f3;
+      --shein-accent-border: #fecdd6;
+      --text-dark: #111827;
+      --text-body: #374151;
+      --text-muted: #6b7b8d;
+      --bg-page: #ffffff;
+      --border-light: #e5e7eb;
+      --green: #22c55e;
     }
 
     * {
@@ -47,484 +38,876 @@
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-cream);
-      color: var(--text-black);
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
-      line-height: 1.45;
-      border-bottom: 14px solid var(--pink-soft);
-      min-height: 100vh;
     }
 
     .container {
-      width: 100%;
-      max-width: 440px;
+      max-width: 480px;
       margin: 0 auto;
-      padding: 44px 22px 56px;
+      padding: 0 20px;
     }
 
-    .badge-wrap {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 30px;
+    /* Top Header Bar */
+    .top-bar {
+      background-color: var(--shein-black);
+      padding: 13px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background-color: var(--pink-soft);
-      color: var(--text-black);
-      font-size: 14px;
-      font-weight: 600;
-      padding: 8px 20px;
-      border-radius: 999px;
-      letter-spacing: -0.01em;
-    }
-
-    .ticket-card {
-      position: relative;
-      width: 100%;
-      max-width: 300px;
-      margin: 0 auto 36px;
-      aspect-ratio: 1.58 / 1;
-      background: linear-gradient(115deg, #1b1b1b 0%, #161616 52%, #050505 52.3%, #000000 100%);
-      border-radius: 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14);
-      overflow: hidden;
-      padding: 20px;
-    }
-
-    .ticket-card::before,
-    .ticket-card::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 30px;
-      height: 36px;
-      background-color: var(--pink-soft);
-      border-radius: 50%;
-    }
-
-    .ticket-card::before { left: -17px; }
-    .ticket-card::after { right: -17px; }
-
-    .ticket-amount {
-      font-size: 32px;
-      font-weight: 700;
-      color: #f4dfda;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-    }
-
-    .ticket-label {
-      margin-top: 6px;
-      font-size: 14px;
-      font-weight: 600;
-      color: #f4dfda;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .hero {
-      text-align: center;
-      margin-bottom: 52px;
-    }
-
-    .hero h1 {
-      font-size: 29px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.18;
-      margin-bottom: 16px;
-    }
-
-    .nowrap {
-      white-space: nowrap;
-    }
-
-    .hero p {
-      font-size: 17px;
-      color: #1c1b19;
-      max-width: 340px;
-      margin: 0 auto 30px;
-      font-weight: 400;
-    }
-
-    .cta-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      background-color: #000000;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 18px;
-      font-weight: 700;
-      padding: 20px 28px;
-      border-radius: 999px;
-      border: none;
-      cursor: pointer;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .cta-btn:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
-    }
-
-    .cta-btn:active {
-      transform: scale(0.98);
-    }
-
-    .cta-note {
-      margin-top: 14px;
-      font-size: 14px;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    .section {
-      margin-bottom: 48px;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 27px;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      margin-bottom: 22px;
-    }
-
-    .steps-list {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .step-card {
-      background: var(--card-white);
-      border-radius: 20px;
-      padding: 24px 22px;
-      text-align: center;
-      box-shadow: var(--card-shadow);
-    }
-
-    .step-card h3 {
-      font-size: 21px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 6px;
-    }
-
-    .step-card p {
-      font-size: 15.5px;
-      color: #262523;
-      max-width: 260px;
+    .top-bar-inner {
+      max-width: 480px;
       margin: 0 auto;
-    }
-
-    .tier-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-
-    .tier-card {
-      background: var(--card-white);
-      border-radius: 18px;
-      padding: 24px 12px;
-      text-align: center;
-      box-shadow: var(--card-shadow);
-      border: 3px solid transparent;
-      cursor: pointer;
-      transition: border-color 0.2s ease, transform 0.15s ease;
-    }
-
-    .tier-card.active {
-      border-color: var(--pink-border);
-    }
-
-    .tier-card:hover {
-      transform: translateY(-2px);
-    }
-
-    .tier-card h3 {
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .tier-card p {
-      font-size: 13px;
-      color: #262523;
-      line-height: 1.4;
-    }
-
-    .reviews-list {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .review-card {
-      background: var(--card-white);
-      border-radius: 20px;
-      padding: 22px 20px;
-      box-shadow: var(--card-shadow);
-    }
-
-    .review-header {
+      padding: 0 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 10px;
-      gap: 8px;
     }
 
-    .reviewer {
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 20px;
+      text-decoration: none;
+      letter-spacing: 5px;
+    }
+
+    .live-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .verified-icon {
-      width: 18px;
-      height: 18px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background-color: var(--green);
-      color: #fff;
-      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      padding: 5px 12px;
+      border-radius: 999px;
     }
 
-    .stars {
-      color: var(--gold);
-      font-size: 15px;
-      letter-spacing: 1px;
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      background-color: var(--green);
+      border-radius: 50%;
+      display: inline-block;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.2); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 28px 0 36px;
+    }
+
+    /* Gift Card Graphic (Sleek Monochrome SHEIN E-Gift Card) */
+    .gift-card-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+
+    .gift-card {
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 1.58 / 1;
+      background: linear-gradient(135deg, #1f1f1f 0%, #0a0a0a 58%, #1a1a1a 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      padding: 22px 24px;
+      color: #ffffff;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 22px 42px -12px rgba(17, 17, 17, 0.45), 0 8px 18px -6px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Subtle Editorial Diagonal Sheen */
+    .gift-card::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -45px;
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Subtle Bottom Accent Bar */
+    .gift-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #ffffff 0%, #e63956 100%);
+      z-index: 3;
+    }
+
+    /* Subtle Watermark S */
+    .card-watermark {
+      position: absolute;
+      right: 12px;
+      bottom: -24px;
+      font-size: 155px;
+      font-weight: 800;
+      line-height: 1;
+      color: rgba(255, 255, 255, 0.045);
+      pointer-events: none;
+      user-select: none;
+      z-index: 1;
+    }
+
+    .card-top {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .shein-card-wordmark {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 5.5px;
+      color: #ffffff;
+      line-height: 1;
+    }
+
+    .card-domain {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.62);
+      margin-top: 6px;
+    }
+
+    .card-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 4px 10px;
+      border-radius: 999px;
       white-space: nowrap;
     }
 
-    .review-text {
+    .card-bottom {
+      position: relative;
+      z-index: 2;
+    }
+
+    .card-amount {
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -1.5px;
+      color: #ffffff;
+    }
+
+    .card-balance {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.72);
+      margin-top: 2px;
+      letter-spacing: 0.3px;
+    }
+
+    /* Hero Copy */
+    .hero-title {
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.6px;
+      margin-bottom: 14px;
+      color: #0f172a;
+    }
+
+    .hero-title span {
+      color: var(--shein-accent);
+    }
+
+    .hero-subtext {
       font-size: 15px;
-      color: #1f1e1c;
-      line-height: 1.45;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      line-height: 1.55;
     }
 
-    .faq-list {
-      border-top: 1px solid #dfd8ca;
-      margin-bottom: 32px;
+    /* Primary CTA Button */
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: linear-gradient(180deg, #222222 0%, #0a0a0a 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.3px;
+      padding: 18px 24px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px -6px rgba(17, 17, 17, 0.42);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
 
-    .faq-item {
-      padding: 16px 0;
-      border-bottom: 1px solid #dfd8ca;
-      font-size: 15.5px;
-      line-height: 1.45;
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -6px rgba(17, 17, 17, 0.55);
     }
 
-    .faq-item strong {
-      font-weight: 700;
+    .cta-btn:active {
+      transform: translateY(0);
     }
 
-    .footer {
-      margin-top: 32px;
+    .cta-disclaimer {
       text-align: center;
       font-size: 12px;
       color: var(--text-muted);
-      line-height: 1.6;
+      margin-top: 12px;
+    }
+
+    /* How It Works Section */
+    .steps-section {
+      padding: 20px 0 40px;
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      color: var(--shein-accent);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .section-heading {
+      font-size: 24px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 22px;
+      letter-spacing: -0.4px;
+    }
+
+    .steps-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Vertical Connecting Line */
+    .steps-list::before {
+      content: '';
+      position: absolute;
+      left: 19px;
+      top: 28px;
+      bottom: 28px;
+      width: 1.5px;
+      background-color: #e5e7eb;
+      z-index: 1;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .step-num {
+      width: 38px;
+      height: 38px;
+      min-width: 38px;
+      border-radius: 50%;
+      background-color: var(--shein-black);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(17, 17, 17, 0.22);
+    }
+
+    .step-card {
+      flex: 1;
+      background-color: #fafafa;
+      border: 1px solid #ececec;
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 15px;
+      color: var(--text-body);
+      line-height: 1.45;
+    }
+
+    /* Feedback / Comments Section */
+    .feedback-section {
+      padding: 16px 0 36px;
+    }
+
+    .feedback-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #f1f5f9;
+      margin-bottom: 18px;
+    }
+
+    .feedback-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .feedback-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #16a34a;
+      letter-spacing: 0.6px;
+    }
+
+    /* Comment Input */
+    .comment-input-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .you-avatar {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      border-radius: 50%;
+      background-color: #f3f4f6;
+      color: var(--shein-black);
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comment-form {
+      flex: 1;
+    }
+
+    .comment-input {
+      width: 100%;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid #e2e8f0;
+      background-color: #ffffff;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text-dark);
+      outline: none;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+      transition: border-color 0.2s;
+    }
+
+    .comment-input:focus {
+      border-color: var(--shein-black);
+    }
+
+    /* Comment List */
+    .comments-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .comment-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .comment-avatar {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: #e2e8f0;
+    }
+
+    .comment-content {
+      flex: 1;
+    }
+
+    .comment-bubble {
+      background-color: #ffffff;
+      border: 1px solid #f1f5f9;
+      border-radius: 16px;
+      padding: 14px 16px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .comment-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+
+    .comment-author {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--shein-black);
+    }
+
+    .comment-time {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .comment-text {
+      font-size: 14.5px;
+      color: var(--text-body);
+      line-height: 1.45;
+    }
+
+    .like-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      margin-left: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid #e2e8f0;
+      background-color: #ffffff;
+      color: #475569;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .like-btn.liked {
+      background-color: var(--shein-accent-light);
+      border-color: var(--shein-accent-border);
+      color: var(--shein-accent);
+    }
+
+    .like-btn svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .load-more-btn {
+      width: 100%;
+      margin-top: 22px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      border: 1px solid #e2e8f0;
+      background-color: #ffffff;
+      color: var(--text-dark);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      transition: background-color 0.15s;
+    }
+
+    .load-more-btn:hover {
+      background-color: #f8fafc;
+    }
+
+    /* Bottom CTA */
+    .bottom-cta-section {
+      padding: 10px 0 36px;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid #f1f5f9;
+      padding: 28px 0 44px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .footer-badge {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--shein-black);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 13.5px;
+      letter-spacing: 3.5px;
+      padding: 7px 14px;
+      border-radius: 8px;
+    }
+
+    .footer-club {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.3px;
+    }
+
+    .footer-text {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      line-height: 1.5;
     }
   </style>
 </head>
 <body>
+
+  <!-- Top Header -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="#claim" class="brand-logo">SHEIN</a>
+      <div class="live-pill">
+        <span class="live-dot"></span>
+        LIVE
+      </div>
+    </div>
+  </header>
+
   <main class="container">
     <!-- Hero Section -->
     <section class="hero">
-      <div class="badge-wrap">
-        <span class="badge" id="geo-badge">US Members Only • Updated Today</span>
+      <div class="gift-card-wrap">
+        <div class="gift-card">
+          <div class="card-watermark" aria-hidden="true">S</div>
+
+          <div class="card-top">
+            <div>
+              <div class="shein-card-wordmark">SHEIN</div>
+              <div class="card-domain">Fashion &amp; Lifestyle</div>
+            </div>
+            <div class="card-tag">GIFT CARD</div>
+          </div>
+
+          <div class="card-bottom">
+            <div class="card-amount">$750</div>
+            <div class="card-balance">SHEIN App &amp; Online</div>
+          </div>
+        </div>
       </div>
 
-      <div class="ticket-card" aria-label="$100 to $250 Shein Haul Credit">
-        <div class="ticket-amount">$100 – $250</div>
-        <div class="ticket-label">SHEIN HAUL CREDIT</div>
-      </div>
+      <h1 class="hero-title">
+        Get a <span>$750 SHEIN</span> gift card today
+      </h1>
 
-      <h1>Unlock Your <span class="nowrap">$100–$250</span><br />Shein Haul Credit</h1>
-      <p>Complete 2–3 quick partner app trials to claim your shopping code.</p>
+      <p class="hero-subtext">
+        IMPORTANT: Complete a few partner deals to get your gift card code straight to your email.
+      </p>
 
-      <a href="#" class="cta-btn geo-link">Claim Haul Credit &rarr;</a>
-      <div class="cta-note">Takes ~10 mins • No credit card needed</div>
+      <a href="#" id="claim" class="cta-btn">
+        CLAIM MY $750 GIFT CARD <span>&rarr;</span>
+      </a>
+      <p class="cta-disclaimer">Partner offers required. Terms apply.</p>
     </section>
 
     <!-- How It Works Section -->
-    <section class="section">
-      <h2 class="section-title">How It Works</h2>
+    <section class="steps-section">
+      <div class="section-kicker">3 SIMPLE STEPS</div>
+      <h2 class="section-heading">How it works</h2>
+
       <div class="steps-list">
-        <div class="step-card">
-          <h3>1. Enter Your Email</h3>
-          <p>Lock in your haul reward spot in 30 seconds</p>
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-card">Tap the claim button above to open the partner offer page.</div>
         </div>
-        <div class="step-card">
-          <h3>2. Try 2–3 Quick Apps</h3>
-          <p>Complete fast partner app deals on your phone</p>
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-card">Complete a few simple partner offers to unlock your gift card.</div>
         </div>
-        <div class="step-card">
-          <h3>3. Get Your Haul Code</h3>
-          <p>Delivered straight to your inbox once verified</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pick Your Tier Section -->
-    <section class="section">
-      <h2 class="section-title">Pick Your Tier</h2>
-      <div class="tier-grid">
-        <div class="tier-card" data-tier="100" role="button" tabindex="0">
-          <h3>$100 Credit</h3>
-          <p>2 Quick Deals • Fastest</p>
-        </div>
-        <div class="tier-card active" data-tier="250" role="button" tabindex="0">
-          <h3>$250 Credit</h3>
-          <p>5 Quick Deals •<br />Most Popular</p>
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div class="step-card">Enter your email to receive your SHEIN gift card.</div>
         </div>
       </div>
     </section>
 
-    <!-- Recent Claims Section -->
-    <section class="section">
-      <h2 class="section-title">Recent Claims</h2>
-      <div class="reviews-list">
-        <div class="review-card">
-          <div class="review-header">
-            <div class="reviewer">
-              Maya R. • Verified <span class="verified-icon">✓</span>
+    <!-- Feedback / Comments Section -->
+    <section class="feedback-section">
+      <div class="feedback-header">
+        <div class="feedback-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e63956" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Feedback
+        </div>
+        <div class="feedback-live">
+          <span class="live-dot"></span>
+          LIVE
+        </div>
+      </div>
+
+      <!-- Write a Comment -->
+      <div class="comment-input-row">
+        <div class="you-avatar">You</div>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentInput" class="comment-input" placeholder="Write a comment..." autocomplete="off" />
+        </form>
+      </div>
+
+      <!-- Comments Feed -->
+      <div class="comments-list" id="commentsList">
+        <!-- Comment 1 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.pravatar.cc/100?img=47" alt="Zoe M." />
+          <div class="comment-content">
+            <div class="comment-bubble">
+              <div class="comment-meta">
+                <span class="comment-author">Zoe M.</span>
+                <span class="comment-time">1h</span>
+              </div>
+              <p class="comment-text">Just checked out a 42-item SHEIN cart with dresses, boots, and loungewear and paid $0 out of pocket! Biggest haul of my life 🛍️✨</p>
             </div>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <button class="like-btn liked" onclick="toggleLike(this)">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              <span>104</span>
+            </button>
           </div>
-          <p class="review-text">“Thought it was fake tbh lol but I did 2 quick game apps and got my $100 code the next day”</p>
         </div>
 
-        <div class="review-card">
-          <div class="review-header">
-            <div class="reviewer">
-              Chloe T. • Verified <span class="verified-icon">✓</span>
+        <!-- Comment 2 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.pravatar.cc/100?img=45" alt="Hailey K." />
+          <div class="comment-content">
+            <div class="comment-bubble">
+              <div class="comment-meta">
+                <span class="comment-author">Hailey K.</span>
+                <span class="comment-time">2h</span>
+              </div>
+              <p class="comment-text">Loaded the gift card straight into my SHEIN wallet and ordered my entire vacation wardrobe plus SHEGLAM makeup 💄</p>
             </div>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <button class="like-btn" onclick="toggleLike(this)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              <span>79</span>
+            </button>
           </div>
-          <p class="review-text">“Super easy, just make sure you actually finish the steps inside the partner apps”</p>
+        </div>
+
+        <!-- Comment 3 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.pravatar.cc/100?img=32" alt="Ariana P." />
+          <div class="comment-content">
+            <div class="comment-bubble">
+              <div class="comment-meta">
+                <span class="comment-author">Ariana P.</span>
+                <span class="comment-time">4h</span>
+              </div>
+              <p class="comment-text">My closet was begging for a refresh and $750 goes SO far on SHEIN—still have over $300 left on my balance 😍</p>
+            </div>
+            <button class="like-btn" onclick="toggleLike(this)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              <span>66</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Comment 4 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.pravatar.cc/100?img=25" alt="Brooklyn T." />
+          <div class="comment-content">
+            <div class="comment-bubble">
+              <div class="comment-meta">
+                <span class="comment-author">Brooklyn T.</span>
+                <span class="comment-time">6h</span>
+              </div>
+              <p class="comment-text">Got matching gym sets, cozy coats, bags, and room decor all in one order. Delivery guy is gonna hate me this week 😂</p>
+            </div>
+            <button class="like-btn" onclick="toggleLike(this)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              <span>88</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Comment 5 -->
+        <div class="comment-item">
+          <img class="comment-avatar" src="https://i.pravatar.cc/100?img=44" alt="Ella V." />
+          <div class="comment-content">
+            <div class="comment-bubble">
+              <div class="comment-meta">
+                <span class="comment-author">Ella V.</span>
+                <span class="comment-time">8h</span>
+              </div>
+              <p class="comment-text">Finished the partner deals on my lunch break and got my SHEIN code by the afternoon. Already tracking two giant packages 📦</p>
+            </div>
+            <button class="like-btn liked" onclick="toggleLike(this)">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              <span>55</span>
+            </button>
+          </div>
         </div>
       </div>
+
+      <button class="load-more-btn" id="loadMoreBtn" onclick="loadMoreComments()">
+        Load more comments
+      </button>
     </section>
 
-    <!-- Quick Questions Section -->
-    <section class="section">
-      <h2 class="section-title">Quick Questions</h2>
-      <div class="faq-list">
-        <div class="faq-item">
-          <strong>How long does it take?</strong> — Usually 10–15 minutes.
-        </div>
-        <div class="faq-item">
-          <strong>Is this affiliated with Shein?</strong> — Independent reward program; sponsored deals required.
-        </div>
-      </div>
-
-      <a href="#" class="cta-btn geo-link">Start My Haul Credit &rarr;</a>
+    <!-- Bottom CTA -->
+    <section class="bottom-cta-section">
+      <a href="#" class="cta-btn">
+        CLAIM MY $750 GIFT CARD <span>&rarr;</span>
+      </a>
     </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <p>&copy; <span id="year"></span> shndeals.us • Independent Rewards Promotion</p>
-      <p>Not affiliated with or endorsed by SHEIN. Sponsored deals required to claim rewards.</p>
-    </footer>
   </main>
 
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <div class="footer-badge">SHEIN</div>
+        <span class="footer-club">Rewards Club</span>
+      </div>
+      <p class="footer-text">Independent promotion. Not affiliated with SHEIN or Roadget Business Pte. Ltd. Open to US residents 18+.</p>
+      <p class="footer-text">&copy; 2026 Rewards Club. All rights reserved.</p>
+    </div>
+  </footer>
+
   <script>
-    const TIER1_COUNTRIES = ["US", "GB", "CA", "AU"];
-    const BADGE_LABELS = {
-      US: "US Members Only • Updated Today",
-      GB: "UK Members Only • Updated Today",
-      CA: "CA Members Only • Updated Today",
-      AU: "AU Members Only • Updated Today"
-    };
-
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    // Tier selection highlight
-    const tierCards = document.querySelectorAll(".tier-card");
-    tierCards.forEach((card) => {
-      card.addEventListener("click", () => {
-        tierCards.forEach((c) => c.classList.remove("active"));
-        card.classList.add("active");
-      });
+    // Apply top OFFER_LINK to all CTA buttons
+    document.querySelectorAll('.cta-btn').forEach(btn => {
+      btn.href = OFFER_LINK;
     });
 
-    // Helper with timeout so a slow geo API never blocks clicks
-    async function fetchWithTimeout(url, ms = 1800) {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), ms);
-      try {
-        const res = await fetch(url, { signal: controller.signal });
-        clearTimeout(timer);
-        if (!res.ok) return null;
-        return await res.json();
-      } catch (e) {
-        clearTimeout(timer);
-        return null;
-      }
-    }
+    // Toggle Like Button
+    function toggleLike(btn) {
+      const countSpan = btn.querySelector('span');
+      const svg = btn.querySelector('svg');
+      let count = parseInt(countSpan.textContent, 10);
 
-    let finalUrl = OTHER_COUNTRIES_LINK;
-
-    async function setupGeoRouting() {
-      let countryCode = "";
-
-      const primary = await fetchWithTimeout("https://get.geojs.io/v1/ip/country.json");
-      if (primary && primary.country) {
-        countryCode = primary.country.toUpperCase();
+      if (btn.classList.contains('liked')) {
+        btn.classList.remove('liked');
+        countSpan.textContent = count - 1;
+        svg.setAttribute('fill', 'none');
+        svg.setAttribute('stroke', 'currentColor');
+        svg.setAttribute('stroke-width', '2');
       } else {
-        const fallback = await fetchWithTimeout("https://api.country.is/");
-        if (fallback && fallback.country) {
-          countryCode = fallback.country.toUpperCase();
-        }
+        btn.classList.add('liked');
+        countSpan.textContent = count + 1;
+        svg.setAttribute('fill', 'currentColor');
+        svg.removeAttribute('stroke');
       }
-
-      const isTier1 = TIER1_COUNTRIES.includes(countryCode);
-      finalUrl = isTier1 ? US_UK_CA_AU_LINK : OTHER_COUNTRIES_LINK;
-
-      const badgeEl = document.getElementById("geo-badge");
-      if (isTier1 && BADGE_LABELS[countryCode]) {
-        badgeEl.textContent = BADGE_LABELS[countryCode];
-      } else if (countryCode) {
-        badgeEl.textContent = "International Members • Updated Today";
-      }
-
-      document.querySelectorAll(".geo-link").forEach((btn) => {
-        btn.setAttribute("href", finalUrl);
-      });
     }
 
-    const geoReady = setupGeoRouting();
+    // Post a New Comment
+    document.getElementById('commentForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const input = document.getElementById('commentInput');
+      const text = input.value.trim();
+      if (!text) return;
 
-    // Real instant redirect on click
-    document.querySelectorAll(".geo-link").forEach((btn) => {
-      btn.addEventListener("click", async (e) => {
-        e.preventDefault();
-        await geoReady;
-        window.location.href = finalUrl;
-      });
+      const list = document.getElementById('commentsList');
+      const item = document.createElement('div');
+      item.className = 'comment-item';
+      item.innerHTML = `
+        <div class="you-avatar" style="width:40px;height:40px;min-width:40px;">You</div>
+        <div class="comment-content">
+          <div class="comment-bubble">
+            <div class="comment-meta">
+              <span class="comment-author">You</span>
+              <span class="comment-time">Just now</span>
+            </div>
+            <p class="comment-text"></p>
+          </div>
+          <button class="like-btn" onclick="toggleLike(this)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+            <span>0</span>
+          </button>
+        </div>
+      `;
+      item.querySelector('.comment-text').textContent = text;
+      list.prepend(item);
+      input.value = '';
     });
+
+    // Load More Comments
+    function loadMoreComments() {
+      const btn = document.getElementById('loadMoreBtn');
+      const list = document.getElementById('commentsList');
+      const extraComments = [
+        {
+          name: 'Kylie B.',
+          time: '11h',
+          img: 'https://i.pravatar.cc/100?img=20',
+          text: 'Took me about 15 minutes to finish the partner deals, got my SHEIN digital gift card email the same afternoon!',
+          likes: 43
+        },
+        {
+          name: 'Mackenzie R.',
+          time: '15h',
+          img: 'https://i.pravatar.cc/100?img=16',
+          text: 'Grabbed outfits for me and my bestie plus a bunch of cute phone cases and jewelry. Best haul ever 💅',
+          likes: 64
+        }
+      ];
+
+      extraComments.forEach(c => {
+        const item = document.createElement('div');
+        item.className = 'comment-item';
+        item.innerHTML = `
+          <img class="comment-avatar" src="${c.img}" alt="${c.name}" />
+          <div class="comment-content">
+            <div class="comment-bubble">
+              <div class="comment-meta">
+                <span class="comment-author">${c.name}</span>
+                <span class="comment-time">${c.time}</span>
+              </div>
+              <p class="comment-text">${c.text}</p>
+            </div>
+            <button class="like-btn" onclick="toggleLike(this)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              <span>${c.likes}</span>
+            </button>
+          </div>
+        `;
+        list.appendChild(item);
+      });
+
+      btn.style.display = 'none';
+    }
   </script>
 </body>
 </html>
